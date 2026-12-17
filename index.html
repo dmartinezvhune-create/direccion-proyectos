@@ -218,7 +218,7 @@ details[open] .pl{transform:rotate(45deg)}
 <div class="tk"><table class="stack"><thead><tr><th>Tarea</th><th>Cuándo</th><th>Entregable</th></tr></thead><tbody>
 <tr><td>Verificar cada venta declarada con la ficha de llamada, el registro del CRM y el justificante de pago</td><td>Semanal</td><td>Ventas verificadas</td></tr>
 <tr><td>Preparar la liquidación mensual por persona y por proyecto y validarla con el cliente</td><td>Últimos días del mes</td><td>Liquidación validada</td></tr>
-<tr><td>Entregar la liquidación al CEO para facturar al cliente y pagar al equipo la primera semana del mes siguiente</td><td>Día 1–3</td><td>Liquidación cerrada</td></tr>
+<tr><td>Entregar la liquidación al CEO para facturar al cliente y pagar al equipo en los 15 días siguientes al cierre del mes</td><td>Día 1–3</td><td>Liquidación cerrada</td></tr>
 <tr><td>Registrar anulaciones y devoluciones y regularizarlas en la liquidación siguiente</td><td>Cuando ocurra</td><td>Regularización</td></tr>
 </tbody></table></div></details>
 
@@ -453,15 +453,15 @@ table.m td:first-child,table.m th:first-child{text-align:left}
 <div class="tr">
 <div><b class="num">2 %</b><h3>Cuándo se cobra el 2 %</h3><p>Cada mes, en cada proyecto en el que haya hecho estas cinco funciones mínimas.</p>
 <ol class="cond"><li>Una reunión individual semanal con cada closer o setter, o con su Responsable de Proyecto.</li><li>La revisión semanal de al menos dos fichas o llamadas por persona.</li><li>El cuadro de mando del proyecto enviado al CEO cada lunes.</li><li>El informe mensual al cliente antes del día 5.</li><li>Las ventas verificadas y la liquidación del mes validada con el cliente.</li></ol></div>
-<div><b class="num">3 %</b><h3>Cuándo se cobra el 3 %</h3><p>Sustituye al 2 % en todas las ventas del mes de todos sus proyectos cuando se cumplen a la vez estas tres condiciones.</p>
-<ol class="cond"><li><b>Funciones completas.</b> Las cinco funciones mínimas hechas en todos sus proyectos.</li><li><b>Escala.</b> Dirige a la vez, todo el mes, al menos tres proyectos activos. Un proyecto activo es un cliente con contrato en vigor y al menos un closer o setter trabajando.</li><li><b>Objetivo.</b> El conjunto de sus proyectos alcanza el objetivo mensual de ventas cerradas fijado en el contrato.</li></ol></div>
+<div><b class="num">3 %</b><h3>Cuándo se cobra el 3 %</h3><p>Sustituye al 2 % en todas las ventas del mes de todos sus proyectos cuando se cumplen a la vez estas dos condiciones.</p>
+<ol class="cond"><li><b>Funciones completas.</b> Las cinco funciones mínimas hechas en todos sus proyectos.</li><li><b>Escala.</b> Dirige a la vez, todo el mes, al menos tres proyectos activos. Un proyecto activo es un cliente con contrato en vigor y al menos un closer o setter trabajando.</li></ol><p style="margin-top:10px;font-size:14px">Crecer en ventas es una declaración de intenciones compartida, sin cifra exigible.</p></div>
 </div>
 <ul class="rules">
 <li>Si en un proyecto falta alguna de las cinco funciones, Closer Search lo comunica por escrito y ese mes no se cobra porcentaje en ese proyecto, salvo baja médica, fuerza mayor o causa del cliente o de Closer Search.</li>
-<li>Si falta una de las tres condiciones del 3 %, se cobra el 2 %. Nunca se suman.</li>
+<li>Si falta una de las dos condiciones del 3 %, se cobra el 2 %. Nunca se suman.</li>
 <li>Se calcula mes a mes, sin efecto retroactivo.</li>
 <li>Se cobra cuando Closer Search cobra la comisión de esa venta. Si la venta se paga a plazos, en proporción a cada pago.</li>
-<li>Se liquida cada mes y se paga la primera semana del mes siguiente, cuando el cliente ha validado la liquidación.</li>
+<li>Se liquida cada mes y se paga en los 15 días siguientes al cierre del mes, una vez validada la liquidación con el propietario de la empresa cliente.</li>
 <li>Las ventas anuladas o devueltas se descuentan en la liquidación siguiente.</li>
 <li>Si, con autorización del CEO, cierra ventas como closer o setter, suma la comisión comercial a la de dirección.</li>
 <li>En los proyectos que no dirige no cobra nada. Las condiciones se revisan cada trimestre con el CEO.</li>
@@ -476,7 +476,6 @@ table.m td:first-child,table.m th:first-child{text-align:left}
 <label><input type="checkbox" id="f3" checked> Cuadro de mando cada lunes</label>
 <label><input type="checkbox" id="f4" checked> Informe mensual antes del día 5</label>
 <label><input type="checkbox" id="f5" checked> Liquidación validada</label>
-<label><input type="checkbox" id="ob"> Objetivo mensual de ventas cumplido</label>
 </div>
 <div class="fs">
 <label>Proyectos activos todo el mes<input id="np" type="number" min="0" step="1" value="2"></label>
@@ -555,8 +554,8 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="cl">
 <div><i>1·2</i><span><b>Objeto y funciones</b><p>Dirección operativa de los proyectos asignados, desde la firma con el cliente hasta el cierre. Las nueve funciones van detalladas en el Anexo VII.</p></span></div>
 <div><i>4</i><span><b>Relación y límites</b><p>Mercantil, como autónomo. Dirige al equipo por objetivos, sin contratar ni fijar condiciones. Es el contacto operativo del CEO del cliente, sin negociar ni firmar por Closer Search.</p></span></div>
-<div><i>5</i><span><b>Retribución</b><p>2 % con las cinco funciones mínimas. 3 % con funciones completas, tres proyectos activos y objetivo cumplido. Más la comisión comercial si cierra ventas.</p></span></div>
-<div><i>6</i><span><b>Pago</b><p>Liquidación mensual validada por el cliente y pago la primera semana del mes siguiente, con detalle por proyecto.</p></span></div>
+<div><i>5</i><span><b>Retribución</b><p>2 % con las cinco funciones mínimas. 3 % con funciones completas y tres proyectos activos todo el mes. Más la comisión comercial si cierra ventas.</p></span></div>
+<div><i>6</i><span><b>Pago</b><p>Liquidación mensual validada con el propietario de la empresa cliente y pago en los 15 días siguientes al cierre del mes, con detalle por proyecto.</p></span></div>
 <div><i>7·8</i><span><b>Prueba y salida</b><p>90 días de prueba con preaviso de 7 días, luego 15 días. Traspaso ordenado de proyectos, accesos y datos.</p></span></div>
 <div><i>9·10</i><span><b>No captación y confidencialidad</b><p>Ni clientes ni equipo durante el contrato y 12 meses después. Secreto de las condiciones económicas.</p></span></div>
 <div><i>11</i><span><b>Protección de datos</b><p>Subencargado de los datos de los leads y encargado de los datos del equipo. Formación y compromiso antes de acceder, con el Delegado de Protección de Datos identificado.</p></span></div>
@@ -620,9 +619,10 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="outline"><ul><li>Una reunión individual semanal con cada closer o setter del proyecto, o con su Responsable de Proyecto si lo hubiera.</li><li>La revisión semanal de al menos dos fichas o llamadas por persona.</li><li>El envío al CEO, cada lunes, del cuadro de mando del proyecto.</li><li>La entrega al cliente del informe mensual antes del día 5 del mes siguiente.</li><li>La verificación de las ventas y la liquidación del mes, validada con el cliente.</li></ul></div>
 <div class="beige"><h4>Si falta alguna función</h4><p>Closer Search lo comunicará por escrito en los cinco días siguientes al cierre del mes y no se devengará el porcentaje de ese proyecto en ese mes. No se aplicará cuando la falta se deba a baja médica acreditada, fuerza mayor o causa imputable al cliente o a Closer Search.</p></div></div></details>
 <details class="cc"><summary><span class="cn">05B</span><span>Cláusula 5 bis · Cuándo se cobra el 3 %</span><span class="pl">+</span></summary><div class="cb">
-<p>El 3 % sustituye al 2 % sobre todas las ventas del mes de todos los proyectos que dirige cuando ese mes se cumplen a la vez las tres condiciones siguientes.</p>
-<div class="outline"><ul><li><b>Funciones completas.</b> Ha realizado las cinco funciones mínimas de la Cláusula 5 en todos sus proyectos.</li><li><b>Escala.</b> Dirige al mismo tiempo, durante todo el mes, al menos tres (3) proyectos activos. Se entiende por proyecto activo el de un cliente con contrato en vigor y al menos un closer o setter trabajando en él.</li><li><b>Objetivo.</b> El conjunto de sus proyectos alcanza el objetivo mensual de ventas cerradas fijado en el Anexo I.</li></ul></div>
-<p>Si falta cualquiera de las tres, se aplica el 2 % en los términos de la Cláusula 5. El tramo se calcula mes a mes, sin efecto retroactivo sobre meses anteriores. El número mínimo de proyectos y el objetivo mensual figuran en el Anexo I y solo pueden modificarse por escrito firmado por ambas partes, con efecto a partir del mes siguiente.</p></div></details>
+<p>El 3 % sustituye al 2 % sobre todas las ventas del mes de todos los proyectos que dirige cuando ese mes se cumplen a la vez las dos condiciones siguientes.</p>
+<div class="outline"><ul><li><b>Funciones completas.</b> Ha realizado las cinco funciones mínimas de la Cláusula 5 en todos sus proyectos.</li><li><b>Escala.</b> Dirige al mismo tiempo, durante todo el mes, al menos tres (3) proyectos activos. Se entiende por proyecto activo el de un cliente con contrato en vigor y al menos un closer o setter trabajando en él.</li></ul></div>
+<p>Si falta cualquiera de las dos, se aplica el 2 % en los términos de la Cláusula 5. El tramo se calcula mes a mes, sin efecto retroactivo sobre meses anteriores. El número mínimo de proyectos figura en el Anexo I y solo puede modificarse por escrito firmado por ambas partes, con efecto a partir del mes siguiente.</p>
+<div class="beige"><h4>Declaración de intenciones</h4><p>Las partes comparten la intención de hacer crecer el volumen de ventas de los proyectos, sin que ello suponga un objetivo cuantitativo exigible ni una condición para el devengo de los porcentajes.</p></div></div></details>
 <details class="cc"><summary><span class="cn">05C</span><span>Cláusula 5 ter · Devengo, venta cerrada y acumulación</span><span class="pl">+</span></summary><div class="cb">
 <div class="beige"><h4>Definición de venta cerrada y devengo</h4>
 <p>Es venta cerrada aquella en la que el comprador del cliente ha suscrito el contrato o documento equivalente y ha abonado, al menos, el primer pago o anticipo. El porcentaje se devenga cuando Closer Search cobra del cliente la comisión de esa venta. Si la venta se paga a plazos, se devenga en proporción a cada pago cobrado. Las cantidades no cobradas o devueltas no generan porcentaje y, si ya se hubiera abonado, se compensarán en la liquidación siguiente.</p></div>
@@ -631,7 +631,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <p><b>Sin cargos.</b> El Director/a no abonará a Closer Search cantidad alguna por la guía de ventas, las herramientas ni por ningún otro concepto derivado del presente contrato.</p></div></details>
 <details class="cc"><summary><span class="cn">06</span><span>Cláusula 6 · Facturación y forma de pago</span><span class="pl">+</span></summary><div class="cb"><div class="tight">
 <p><b>Periodicidad.</b> Closer Search liquidará al Director/a cada mes los porcentajes devengados, una vez verificadas las ventas y validada la liquidación por cada cliente.</p>
-<p><b>Plazo de pago.</b> Closer Search abonará el importe en la primera semana del mes siguiente, una vez el cliente haya validado la liquidación, y en todo caso en el plazo máximo de treinta (30) días naturales desde el cierre del mes.</p>
+<p><b>Plazo de pago.</b> Closer Search abonará el importe dentro de los quince (15) días naturales siguientes al cierre de cada mes, una vez revisada y validada la liquidación con el propietario de la empresa cliente.</p>
 <p><b>Forma de pago.</b> Por transferencia bancaria a la cuenta que el Director/a designe, previa emisión de la factura correspondiente dirigida a Closer Search Consulting, S.L. (Sociedad Unipersonal).</p>
 <p><b>Detalle.</b> Cada liquidación indicará, por proyecto, las ventas cerradas, su base imponible, el tramo aplicado y el importe resultante.</p>
 <p><b>IVA.</b> Los importes de este contrato se entienden sin IVA, que se repercutirá conforme a la normativa aplicable, junto con la retención de IRPF que, en su caso, proceda.</p>
@@ -692,10 +692,9 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="kv"><b>Tramo base (Cláusula 5)</b><span>2 % sobre la base imponible</span></div>
 <div class="kv"><b>Tramo de escala (Cláusula 5 bis)</b><span>3 % sobre la base imponible</span></div>
 <div class="kv"><b>Proyectos activos mínimos para el 3 %</b><span>3 (tres)</span></div>
-<div class="kv"><b>Objetivo mensual de ventas cerradas</b><span><span class="blank"></span></span></div>
 <div class="kv"><b>Comisión si actúa como closer o setter</b><span>8 % sobre la base imponible</span></div>
 <div class="kv"><b>Periodo de prueba</b><span>90 días</span></div>
-<div class="kv"><b>Liquidación</b><span>Mensual, pago la primera semana del mes siguiente</span></div>
+<div class="kv"><b>Liquidación</b><span>Mensual, pago en los 15 días siguientes al cierre del mes, tras validarla con el cliente</span></div>
 <div class="kv"><b>Canales autorizados</b><span>Correo y WhatsApp Business de empresa</span></div>
 <div class="kv"><b>Otras condiciones particulares</b><span><span class="blank"></span></span></div>
 <p class="note">Firmado como Anexo I inseparable del contrato principal.</p></div></details>
@@ -750,7 +749,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <p class="note">Firmado como Anexo VI inseparable del contrato principal.</p></div></details>
 <details class="cc"><summary><span class="cn">VII</span><span>Anexo VII · Funciones del Director/a</span><span class="pl">+</span></summary><div class="cb"><p>Descripción detallada de las funciones de la Cláusula 2, con sus tareas y plazos.</p><p class="fh">A · Recoger el proyecto y arrancarlo</p><ul class="fl"><li>Recibir del CEO el traspaso con contrato, diagnóstico, comisión y condiciones (día 0).</li><li>Presentarse al CEO o fundador del cliente como su contacto operativo directo (días 1–2).</li><li>Dirigir la reunión de arranque. Oferta, embudo, origen y volumen mínimo de leads, criterios de lead válido, horarios, CRM y enlaces de pago (semana 1).</li><li>Definir el equipo con Gestión de Talento y validar con Formación el informe operativo y la guía de ventas (semana 1).</li><li>Montar los canales y hacer la acogida del primer día de cada persona, con contrato y protección de datos firmados antes de dar accesos.</li><li>Fijar por escrito los objetivos del primer mes.</li></ul><p class="fh">B · Dirigir al equipo</p><ul class="fl"><li>Asignar personas, turnos y leads según la carga.</li><li>Reunión individual semanal de 20 a 30 minutos con cada persona y reunión de equipo semanal por proyecto.</li><li>Revisar cada semana al menos dos fichas o llamadas por persona y pasar a Formación los patrones.</li><li>Abrir un plan de mejora a 30 días tras dos semanas seguidas por debajo del objetivo.</li><li>Gestionar ausencias, sustituciones y refuerzos.</li></ul></div></details>
 <details class="cc"><summary><span class="cn">VII</span><span>Anexo VII (continuación) · Funciones del Director/a</span><span class="pl">+</span></summary><div class="cb"><p class="fh">C · Medir</p><ul class="fl"><li>Cuadro de mando semanal de cada proyecto. Leads, contactos, agendas, asistencias, cierres, tasa de cierre, ticket medio y objeciones.</li><li>Comprobar el volumen mínimo de leads del cliente y escalar si no se cumple.</li><li>Resumen consolidado al CEO cada lunes.</li></ul><p class="fh">D · Relación con el cliente</p><ul class="fl"><li>Contacto operativo directo con el CEO del cliente y reunión de seguimiento cada quince días.</li><li>Atender el grupo de WhatsApp de soporte con respuesta el mismo día laborable.</li><li>Informe mensual antes del día 5 con resultados, objeciones y propuestas para su embudo.</li><li>Revisión trimestral con el cliente y el CEO de Closer Search.</li></ul></div></details>
-<details class="cc"><summary><span class="cn">VII</span><span>Anexo VII (continuación) · Funciones del Director/a</span><span class="pl">+</span></summary><div class="cb"><p class="fh">E · Verificar ventas y liquidar</p><ul class="fl"><li>Verificar cada venta con ficha, CRM y justificante.</li><li>Preparar la liquidación mensual por persona y proyecto y validarla con el cliente.</li><li>Entregarla al CEO para facturar y pagar la primera semana del mes siguiente, y regularizar anulaciones.</li></ul><p class="fh">F · Incidencias</p><ul class="fl"><li>Cadena de escalado closer o setter, Responsable, Dirección de Proyectos y CEO.</li><li>Resolver o escalar en un máximo de 48 horas. Aviso inmediato al CEO y a Legal en incidencias críticas.</li><li>Protocolo de baja de un closer con traspaso de leads, retirada de accesos y aviso al cliente.</li></ul><p class="fh">G · Coordinación interna</p><ul class="fl"><li>Brief de perfiles a Talento y participación en la entrevista final.</li><li>Petición de role plays y revisiones a Formación.</li><li>Contratos firmados antes de cada alta, con Legal. Casos para Marketing con permiso del cliente.</li></ul></div></details>
+<details class="cc"><summary><span class="cn">VII</span><span>Anexo VII (continuación) · Funciones del Director/a</span><span class="pl">+</span></summary><div class="cb"><p class="fh">E · Verificar ventas y liquidar</p><ul class="fl"><li>Verificar cada venta con ficha, CRM y justificante.</li><li>Preparar la liquidación mensual por persona y proyecto y validarla con el cliente.</li><li>Entregarla al CEO para facturar y pagar en los 15 días siguientes al cierre del mes, y regularizar anulaciones.</li></ul><p class="fh">F · Incidencias</p><ul class="fl"><li>Cadena de escalado closer o setter, Responsable, Dirección de Proyectos y CEO.</li><li>Resolver o escalar en un máximo de 48 horas. Aviso inmediato al CEO y a Legal en incidencias críticas.</li><li>Protocolo de baja de un closer con traspaso de leads, retirada de accesos y aviso al cliente.</li></ul><p class="fh">G · Coordinación interna</p><ul class="fl"><li>Brief de perfiles a Talento y participación en la entrevista final.</li><li>Petición de role plays y revisiones a Formación.</li><li>Contratos firmados antes de cada alta, con Legal. Casos para Marketing con permiso del cliente.</li></ul></div></details>
 <details class="cc"><summary><span class="cn">VII</span><span>Anexo VII (continuación) · Funciones e indicadores</span><span class="pl">+</span></summary><div class="cb"><p class="fh">H · Cierre de proyecto</p><ul class="fl"><li>Liquidación final, retirada de accesos, devolución o supresión de datos e informe final.</li><li>Reubicar al equipo y documentar los aprendizajes.</li></ul><p class="fh">I · Protección de datos</p><ul class="fl"><li>Cumplir y hacer cumplir la Cláusula 11 bis en todos sus proyectos.</li></ul><p class="fh">Indicadores de la función</p><ul class="fl"><li>Reuniones individuales semanales hechas, 100 %.</li><li>Informes mensuales antes del día 5, 100 %.</li><li>Incidencias resueltas o escaladas en 48 horas, 100 %.</li><li>Liquidaciones validadas sin errores, 100 %.</li><li>Cobertura de una baja en 15 días como máximo.</li><li>Continuidad de los clientes y rotación del equipo, revisión trimestral.</li></ul><p class="note">Firmado como Anexo VII inseparable del contrato principal.</p></div></details></div>
 </div></section>
 
@@ -762,14 +761,14 @@ const $=i=>document.getElementById(i);
 const eur=n=>n.toLocaleString('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:0});
 function calc(){
  const t=+$('t').value||0,v=+$('v').value||0,np=+$('np').value||0,tot=t*v;
- const fn=['f1','f2','f3','f4','f5'].every(i=>$(i).checked),ob=$('ob').checked;
+ const fn=['f1','f2','f3','f4','f5'].every(i=>$(i).checked);
  let d=0,why='';
  if(!fn){why='Falta alguna función mínima. Ese mes no se cobra porcentaje en el proyecto donde falte, salvo causa justificada.'}
- else if(np>=3&&ob){d=3;why='Funciones completas, '+np+' proyectos activos y objetivo cumplido.'}
- else{d=2;why='Se cobra el 2 %. Para el 3 % falta '+[np<3?'dirigir al menos tres proyectos activos':'',!ob?'cumplir el objetivo mensual':''].filter(Boolean).join(' y ')+'.'}
+ else if(np>=3){d=3;why='Funciones completas y '+np+' proyectos activos todo el mes.'}
+ else{d=2;why='Se cobra el 2 %. Para el 3 % falta dirigir al menos tres proyectos activos todo el mes.'}
  $('o0').textContent=d+' %';$('o1').textContent=eur(tot);$('o2').textContent=eur(tot*d/100);$('why').textContent=why;
 }
-['t','v','np','f1','f2','f3','f4','f5','ob'].forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+['t','v','np','f1','f2','f3','f4','f5'].forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
 $('cOpen').onclick=()=>document.querySelectorAll('details.cc').forEach(x=>x.open=true);
 $('cClose').onclick=()=>document.querySelectorAll('details.cc').forEach(x=>x.open=false);
 $('dl').onclick=async()=>{
